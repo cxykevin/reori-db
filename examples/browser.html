@@ -1,0 +1,12 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>reori-db browser example</title>
+<button id="load">加载列表</button>
+<pre id="out"></pre>
+<script type="module">
+  import { ReoriDB } from '../src/reori-db.js';
+  const db = new ReoriDB({ base: './.db/' });
+  document.querySelector('#load').onclick = async () => {
+    document.querySelector('#out').textContent = JSON.stringify(await db.list(), null, 2);
+  };
+</script>

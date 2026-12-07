@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "strict": true,
+    "noEmit": true,
+    "allowJs": false,
+    "lib": ["ES2022", "DOM"]
+  },
+  "include": ["src/reori-db.d.ts"]
+}

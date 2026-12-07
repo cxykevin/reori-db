@@ -1,0 +1,13 @@
+{
+  "name": "reori-db",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/reori-db.js",
+  "types": "./src/reori-db.d.ts",
+  "exports": {
+    ".": {
+      "import": "./src/reori-db.js",
+      "types": "./src/reori-db.d.ts"
+    }
+  }
+}
